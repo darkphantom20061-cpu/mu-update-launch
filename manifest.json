@@ -1,4 +1,6 @@
 {
+  "version_code": 1,
+  "files": {
     "background.jpg": "a0fc818359f43f968f7694b6362565ab2800c6bd4f04c45b0922eb3ae3b719fa",
     "boosty.png": "a59c46a7741c8e653a8783d7ac4523fed67963b17d29ad16735afbce6b25e6a3",
     "discord.png": "f510c112d97bffff790643676d5801d90f2c63996ba2114a31addebdb851af77",
@@ -984,4 +986,5 @@
     "tk/ttk/vistaTheme.tcl": "ec5f203c69df390e9b99944cf3526d6e77dc6f68e9b1a029f326a41afed1ef81",
     "tk/ttk/winTheme.tcl": "ae82bccce708ff9c303cbcb3d4cc3ff5577a60d5b23822ea79e3e07cce3cbbd1",
     "tk/ttk/xpTheme.tcl": "aedb21c6b2909a4bb4686837d2126e521a8cc2b38414a4540387b801ebd75466"
+  }
 }
