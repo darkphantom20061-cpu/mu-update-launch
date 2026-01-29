@@ -1,16 +1,14 @@
 {
-  "version_code": 1,
+  "version_code": 3,
   "files": {
     "background.jpg": "a0fc818359f43f968f7694b6362565ab2800c6bd4f04c45b0922eb3ae3b719fa",
     "boosty.png": "a59c46a7741c8e653a8783d7ac4523fed67963b17d29ad16735afbce6b25e6a3",
     "discord.png": "f510c112d97bffff790643676d5801d90f2c63996ba2114a31addebdb851af77",
-    "font.ttf": "0e71338a9ae45df2ede080567cfab831627bac9a83be601521ddbace4cbed11e",
-    "icon.ico": "fdf324b22472aa244ab06adaf8dd69e4f9c53a4b15d0350904e79760f4bc5ce8",
     "libcrypto-3.dll": "4e5d5d20d6d31e72ab341c81e97b89e514326c4c861b48638243bdf0918cfa43",
     "libffi-8.dll": "eff52743773eb550fcc6ce3efc37c85724502233b6b002a35496d828bd7b280a",
     "libssl-3.dll": "2e4d35b681a172d3298caf7dc670451be7a8ba27c26446efc67470742497a950",
     "logo.png": "a73a75a7e856bb2fced9fc52c58afcb0103061f72047f0689cdbbf2ce03fa8c9",
-    "main.exe": "4f1544ee86513e0e50f679c2f63a53cd92333ff1792fd61b28106fde8b97fb19",
+    "main.exe": "6d39181e332958d09444e77cae05901c2a320cb6d536a5fb8e68341740ec0497",
     "pyexpat.pyd": "b6670d91a76e9f00609752ab19aae0b1ebe00d24d9d8d22068989bbb24d0aa44",
     "python312.dll": "93488fa7e631cc0a2bd808b9eee8617280ee9b6ff499ab424a1a1cbf24d77dc7",
     "select.pyd": "dca5e6d39c5094ce599143cb82f6d8470f0c2a4ce4443499e73f32ed13333fd0",
